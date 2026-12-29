@@ -1,0 +1,4 @@
+interface:
+  display_name: "城市漫游电影"
+  short_description: "按城市重做取材、分景建模、整片渲染、配乐、剪辑和成片检查"
+  default_prompt: "用 $city-film 为我指定的城市拍一部约两分钟的完整三维漫游电影，交付成片和可编辑工程。"
